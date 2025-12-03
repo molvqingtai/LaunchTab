@@ -1,0 +1,4 @@
+{
+  "extends": "./tsconfig.json",
+  "include": ["src", ".releaserc.mjs", "eslint.config.ts", "wxt.config.ts"]
+}
